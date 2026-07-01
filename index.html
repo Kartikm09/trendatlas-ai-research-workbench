@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrendAtlas AI Research Workbench</title>
+    <meta
+      name="description"
+      content="TrendAtlas AI creator research workbench for evidence-backed YouTube trend, competitor, podcast, and brain synthesis runs."
+    />
+    <link rel="icon" href="./assets/auramind-logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="TrendAtlas AI">
+        <img src="./assets/auramind-logo.png" alt="AuraMind" />
+        <span>
+          <strong>TrendAtlas AI</strong>
+          <small>Creator research workbench</small>
+        </span>
+      </a>
+      <div class="top-status" aria-label="System status">
+        <span class="status-dot"></span>
+        <span>Live API endpoint</span>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="app-shell" aria-label="Research setup and trace">
+        <article class="setup-panel">
+          <div class="panel-title">
+            <p class="eyebrow">Step 1</p>
+            <h1>Research setup</h1>
+            <p>
+              Paste a YouTube channel or video, describe the niche, and run one transparent audit.
+              The app shows what it is resolving, fetching, ranking, and synthesizing.
+            </p>
+          </div>
+
+          <form class="research-form" id="researchForm">
+            <label class="field wide">
+              <span>Creator or video URL</span>
+              <input
+                id="creatorUrl"
+                name="creatorUrl"
+                type="url"
+                value="https://www.youtube.com/@mkbhd"
+                placeholder="https://www.youtube.com/@mkbhd or a YouTube video URL"
+              />
+            </label>
+
+            <div class="field-row">
+              <label class="field">
+                <span>Platform</span>
+                <select id="platform" name="platform">
+                  <option value="youtube">YouTube research</option>
+                  <option value="instagram">Instagram manual brief only</option>
+                  <option value="podcast">Podcast brief from web signals</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Market</span>
+                <select id="market" name="market">
+                  <option value="United States">United States</option>
+                  <option value="India">India</option>
+                  <option value="Germany">Germany</option>
+                  <option value="Global">Global</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field wide">
+              <span>Niche</span>
+              <input
+                id="niche"
+                name="niche"
+                type="text"
+                value="AI phones, Apple Intelligence, and premium consumer tech"
+                placeholder="AI phones, B2B SaaS, fitness creators, business podcasts..."
+              />
+            </label>
+
+            <label class="field wide depth-field">
+              <span>Competitor target depth</span>
+              <input id="depth" name="depth" type="range" min="50" max="100" value="86" />
+              <strong><span id="depthValue">86</span> requested competitors</strong>
+            </label>
+
+            <label class="field wide">
+              <span>Seed competitor handles or URLs</span>
+              <textarea id="competitors" name="competitors" rows="3">@Mrwhosetheboss
+@verge
+@Dave2D
+@LinusTechTips</textarea>
+            </label>
+
+            <button class="run-button" id="runDemo" type="submit">Run research audit</button>
+          </form>
+
+          <div class="boundary-note">
+            <strong>Source boundary</strong>
+            <p>
+              The server uses submitted links, public YouTube RSS/watch pages, public metric fallback,
+              Google News RSS, and ZenMux Kimi synthesis. It does not search your computer or perform unauthorized Instagram scraping.
+            </p>
+          </div>
+        </article>
+
+        <aside class="run-panel" aria-label="Processing trace">
+          <div class="panel-title compact">
+            <p class="eyebrow">Step 2</p>
+            <h2 id="traceTitle">Waiting for a research run</h2>
+            <p id="sourceNote">Run the form to see which adapters succeed and which limits remain.</p>
+          </div>
+
+          <div class="signal-spine" aria-label="Research pipeline">
+            <article>
+              <span>01</span>
+              <strong>Resolve</strong>
+              <small>creator/video</small>
+            </article>
+            <article>
+              <span>02</span>
+              <strong>Scan</strong>
+              <small>feeds/watch pages</small>
+            </article>
+            <article>
+              <span>03</span>
+              <strong>Extract</strong>
+              <small>metrics/captions</small>
+            </article>
+            <article>
+              <span>04</span>
+              <strong>Rank</strong>
+              <small>competitors/news</small>
+            </article>
+            <article>
+              <span>05</span>
+              <strong>Brief</strong>
+              <small>Kimi/evidence</small>
+            </article>
+          </div>
+
+          <ol class="operation-log" id="operationLog"></ol>
+          <div class="adapter-grid" id="adapterGrid"></div>
+        </aside>
+      </section>
+
+      <section class="results-panel" id="results" aria-label="Research output">
+        <div class="results-head">
+          <div class="panel-title compact">
+            <p class="eyebrow">Step 3</p>
+            <h2 id="outputTitle">No run yet</h2>
+            <p>Evidence, rankings, news, podcast prep, and brain status appear here after the audit finishes.</p>
+          </div>
+
+          <div class="metric-strip">
+            <article>
+              <span>Requested depth</span>
+              <strong id="statRequested">86</strong>
+            </article>
+            <article>
+              <span>Competitor videos</span>
+              <strong id="statCompetitors">0</strong>
+            </article>
+            <article>
+              <span>Source videos</span>
+              <strong id="statVideos">0</strong>
+            </article>
+            <article>
+              <span>News signals</span>
+              <strong id="statNews">0</strong>
+            </article>
+            <article>
+              <span>Brain mode</span>
+              <strong id="statBrain">Waiting</strong>
+            </article>
+          </div>
+        </div>
+
+        <div class="analysis-grid">
+          <article class="panel wide decision-panel">
+            <div class="panel-head">
+              <span>Decision brief</span>
+              <strong>Source to strategy</strong>
+            </div>
+            <div class="decision-output" id="decisionBrief"></div>
+          </article>
+
+          <article class="panel wide integrity-panel">
+            <div class="panel-head">
+              <span>Research integrity</span>
+              <strong>What actually ran</strong>
+            </div>
+            <div class="integrity-output" id="integrityOutput"></div>
+          </article>
+
+          <article class="panel wide brain-panel">
+            <div class="panel-head">
+              <span>Strategist read</span>
+              <strong id="brainStatus">Not connected</strong>
+            </div>
+            <div class="brain-output" id="brainOutput"></div>
+          </article>
+
+          <article class="panel wide">
+            <div class="panel-head">
+              <span>Competitor video ranking</span>
+              <strong id="competitorCount">0</strong>
+            </div>
+            <div class="competitor-grid" id="competitorGrid"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <span>Source video metadata</span>
+              <strong id="videoCount">0</strong>
+            </div>
+            <div class="list" id="videoList"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <span>Live news and trend signals</span>
+              <strong id="newsCount">0</strong>
+            </div>
+            <div class="list" id="newsList"></div>
+          </article>
+
+          <article class="panel wide">
+            <div class="panel-head">
+              <span>Idea brief</span>
+              <strong id="ideaCount">0</strong>
+            </div>
+            <div class="idea-list" id="ideaList"></div>
+          </article>
+
+          <article class="panel wide">
+            <div class="panel-head">
+              <span>Reel/shorts automation</span>
+              <strong id="shortFormCount">0</strong>
+            </div>
+            <div class="short-form-output" id="shortFormOutput"></div>
+          </article>
+
+          <article class="panel wide">
+            <div class="panel-head">
+              <span>Podcast prep</span>
+              <strong>Question map</strong>
+            </div>
+            <div class="podcast-output" id="podcastOutput"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="implementation-panel" aria-label="Implementation notes">
+        <article>
+          <span>Running now</span>
+          <strong>YouTube RSS, watch-page metadata, public caption samples, public metric fallback, and Google News RSS</strong>
+        </article>
+        <article>
+          <span>Model gateway</span>
+          <strong>Kimi/Moonshot, OpenRouter free route, NVIDIA NIM, or Ollama-compatible endpoints</strong>
+        </article>
+        <article>
+          <span>Honest limits</span>
+          <strong>Watch time, retention, private comments, and unauthorized Instagram scraping are not claimed</strong>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

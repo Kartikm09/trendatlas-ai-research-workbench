@@ -1,0 +1,15 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">TrendAtlas AI Research Workbench</title>
+  <desc id="desc">Hero banner for an evidence-first creator research workbench.</desc>
+  <rect width="1280" height="360" fill="#0A111D"/>
+  <rect x="76" y="64" width="1128" height="232" rx="12" fill="#111B2B" stroke="#2A4962" stroke-width="2"/>
+  <text x="116" y="132" fill="#98F1D7" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">TRENDATLAS AI</text>
+  <text x="116" y="183" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800">Creator research workbench</text>
+  <text x="116" y="229" fill="#D4DEE8" font-family="Inter, Arial, sans-serif" font-size="23">Public-source traces, competitor context, content briefs, and short-form planning.</text>
+  <g transform="translate(848 102)">
+    <rect width="250" height="150" rx="10" fill="#07111F" stroke="#315572"/>
+    <text x="24" y="44" fill="#98F1D7" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">FLOW</text>
+    <text x="24" y="82" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700">Input → Trace → Brief</text>
+    <text x="24" y="119" fill="#D4DEE8" font-family="Inter, Arial, sans-serif" font-size="16">Research output with visible limits</text>
+  </g>
+</svg>

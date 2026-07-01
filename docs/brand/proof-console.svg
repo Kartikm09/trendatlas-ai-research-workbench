@@ -1,0 +1,11 @@
+<svg width="1280" height="280" viewBox="0 0 1280 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">TrendAtlas proof console</title>
+  <desc id="desc">Code-native proof banner for TrendAtlas.</desc>
+  <style>@keyframes blink{50%{opacity:.25}}.b{animation:blink 1.8s infinite}</style>
+  <rect width="1280" height="280" fill="#07111F"/>
+  <rect x="72" y="48" width="1136" height="184" rx="14" fill="#101B2B" stroke="#2A4962" stroke-width="2"/>
+  <text x="112" y="104" fill="#98F1D7" font-family="JetBrains Mono, Menlo, monospace" font-size="20" font-weight="700">trendatlas.check()</text>
+  <text x="112" y="158" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800">creator research with visible source boundaries</text>
+  <text x="112" y="206" fill="#D4DEE8" font-family="JetBrains Mono, Menlo, monospace" font-size="22">api/analyze.js - public signals - QA screenshot - README commands</text>
+  <circle class="b" cx="1138" cy="92" r="11" fill="#98F1D7"/>
+</svg>
